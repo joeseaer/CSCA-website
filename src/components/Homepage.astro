@@ -49,13 +49,8 @@ const en = localeFromUrl(Astro.url) === 'en';
           提供全科备考支持，线下精品课程结合线上智能练习，系统提升学习效率与应试能力
         </p>
         <div class="hero-actions">
-          <a
-            class="button button-primary button-hero"
-            href={site.platform}
-            target="_blank"
-            rel="noopener noreferrer"
-            ><span>了解 HubCSCA</span><span class="button-arrow"
-              ><Icon name="arrow" size={22} /></span
+          <a class="button button-primary button-hero" href={new URL('/', site.platform).href}
+            ><span>立即体验</span><span class="button-arrow"><Icon name="arrow" size={22} /></span
             ></a
           >
           <button class="text-link hero-link" type="button" data-open-contact
